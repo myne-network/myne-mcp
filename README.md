@@ -1,0 +1,307 @@
+# Connect an assistant to myne
+
+Myne is the hospitality CRM at [myne.network](https://myne.network). A cafe, or a venue on Lightspeed, Square, or me&u, connects an assistant here.
+
+The guide is [docs.myne.network/mcp](https://docs.myne.network/mcp/).
+
+Staff use this connection so an assistant can set up campaigns, automations, journeys, forms, and custom records in myne. A partner system that keeps its own data in sync uses the Brands API.
+
+A staff member approves access in myne. The signed-in session lists the tools that person can use. The exact arguments come from that session.
+
+Production: `https://mcp.myne.network/mcp`
+
+Development: `https://mcp.dev.myne.network/mcp`
+
+## Examples
+
+### Bring quiet customers back
+
+Look up the customers who have gone quiet, draft a campaign, and preview who would get it and what they would read. Sending the campaign stays a separate step in myne.
+
+### Track a job myne does not already have a screen for
+
+Define the records, move them through stages, and add a workflow that runs when a record changes. The workflow stays off until someone turns it on.
+
+### Reply to a customer
+
+Open the conversation, draft the reply, and send it once the staff member confirms.
+
+### See how a venue is doing
+
+Open the reports for a venue, a promotion, or labour, then read the one you need.
+
+### Run a repeated admin job
+
+Save an app on the records the brand already keeps, run it, and confirm the change with someone on the team.
+
+## Skills
+
+### Session
+
+See who is signed in and which brand you are on. See which features are on, and turn one on or off. Turning a feature on does not connect a POS or another outside app.
+
+- `user_me`
+- `brand_summary`
+- `features_list`
+- `features_enable`
+- `features_disable`
+
+### Customers
+
+Find a customer, open their profile, and see what they have done. Add a customer, update their details, and link them to a business. A save happens straight away.
+
+- `customers_list_recent`
+- `customers_search`
+- `customers_get`
+- `customers_find`
+- `customers_events`
+- `customers_create`
+- `customers_update`
+- `customers_link_business`
+- `customers_unlink_business`
+- `customers_properties_list`
+- `customers_properties_get`
+- `customers_property_set`
+
+### Businesses
+
+Keep the companies you sell to or work with, and the people on those accounts. Set the owner, the primary contact, and a role. Link a company email domain so mail from that domain lands on the right account. Business accounts need to be turned on for the brand.
+
+- `businesses_list`
+- `businesses_get`
+- `businesses_create`
+- `businesses_update`
+- `businesses_set_contact_role`
+- `businesses_set_primary_contact`
+- `businesses_assign_owner`
+- `businesses_enrich_website`
+- `gmail_domain_mappings_list`
+- `gmail_domain_mappings_get`
+- `gmail_domain_mappings_upsert`
+- `businesses_properties_get`
+- `businesses_property_set`
+
+### Custom properties
+
+Add a field the brand wants on customers, businesses, or staff, such as a preference or a number. Set a value on one record. You can copy a field from a connected system onto that property.
+
+- `custom_properties_list`
+- `custom_properties_get`
+- `custom_properties_create`
+- `custom_properties_update`
+- `custom_properties_materialise`
+- `staff_properties_get`
+- `staff_property_set`
+
+### Products and groups
+
+Look up locations, products, categories, and activities before you build a campaign or an offer. Create and update products and categories. The price is what the customer pays. When you stop selling a product, hide it. Past orders keep it.
+
+- `locations_list`
+- `products_list`
+- `products_get`
+- `products_create`
+- `products_update`
+- `products_remove`
+- `categories_list`
+- `categories_get`
+- `categories_create`
+- `categories_update`
+- `categories_remove`
+- `activities_list`
+- `groups_list`
+- `groups_get`
+- `groups_update`
+
+### Campaigns
+
+See campaigns and how one performed. Draft a campaign for a customer group, including the email, and preview who would receive it and what they would read. A draft does not send.
+
+- `campaigns_list`
+- `campaigns_get`
+- `campaigns_draft_upsert`
+- `campaigns_email_get`
+- `campaigns_email_create`
+- `campaigns_email_update`
+- `campaigns_preview_audience`
+- `campaigns_preview_content`
+
+### Automations
+
+An automation runs when something happens, such as a visit or a reply. Read one, change an inactive one, and check recent runs. Turning it on waits until someone confirms that plan.
+
+- `automations_list`
+- `automations_get`
+- `automations_history`
+- `automations_liquid_placeholders`
+- `automations_liquid_validate`
+- `automations_draft_upsert`
+- `automations_enable`
+- `automations_rerun`
+
+### Journeys
+
+A journey moves one customer or one custom record through stages. Create a journey, place someone on a stage, and update the fields on their card. Placing them on a stage happens straight away.
+
+- `journeys_list`
+- `journeys_get`
+- `journeys_draft_upsert`
+- `journeys_runs_list`
+- `journeys_runs_upsert`
+- `journeys_runs_remove`
+- `journeys_property_map_get`
+- `journeys_property_map_set`
+- `journeys_run_fields_set`
+
+### Inbox
+
+Read recent conversations and open one thread. Draft a reply, preview it, and send it once the staff member confirms. The send goes out as a real message.
+
+- `conversations_list_recent`
+- `conversations_get`
+- `messages_draft_upsert`
+- `messages_preview`
+- `messages_send`
+
+### Signals
+
+Open the reports already in myne for a venue, a promotion, a reservation, or labour. Run a saved dashboard. You can also save a question as a Live Signal. Saving it does not put it on a schedule.
+
+- `signals_dashboards_list`
+- `signals_dashboards_get`
+- `signals_dashboards_run`
+- `signals_reports_search`
+- `signals_reports_get`
+- `signals_list`
+- `signals_get`
+- `signals_create`
+- `signals_update`
+
+### Forms
+
+See the forms customers fill in, and edit the questions. A form can also create a custom record when someone submits it, and it still saves the customer.
+
+- `forms_list`
+- `forms_get`
+- `forms_option_targets`
+- `forms_upsert`
+
+### Images
+
+Search the image library, bring in photos from a website, and name images that have no name. Create or adjust an image, or make a GIF for an email. Placing that image in an email is a separate step.
+
+- `images_list`
+- `images_discover_website`
+- `images_import`
+- `images_describe_status`
+- `images_describe`
+- `images_label`
+- `images_create`
+- `images_gif`
+- `images_jobs`
+
+### Email templates
+
+Open the brand's email templates and save a new one or a change. Use the email design in myne. Saving a template does not send it.
+
+- `email_templates_list`
+- `email_templates_get`
+- `email_templates_create`
+- `email_templates_update`
+
+### Promotions
+
+See offers and open one. Save a draft of an offer. The draft stays off until someone finishes it in myne.
+
+- `promotions_list`
+- `promotions_get`
+- `promotions_draft_upsert`
+
+### Subscriptions
+
+A subscription is a paid membership a customer takes with the brand, such as a coffee club. See packages and who is paying. Save a draft of a package. A draft does not charge anyone. This is separate from the plan the brand pays myne.
+
+- `subscriptions_list`
+- `subscriptions_get`
+- `subscriptions_members`
+- `subscriptions_draft_upsert`
+
+### Loyalty
+
+See a summary of the brand's loyalty programme.
+
+- `loyalty_program_summary`
+
+### Memberships
+
+A membership lets a customer join a team and share part of what they earn, such as a club in a league. List the types and teams before you change them. The first team for a customer saves immediately. Moving them to another team asks for a confirmation.
+
+- `memberships_list`
+- `membership_types_create`
+- `membership_types_update`
+- `membership_types_archive`
+- `membership_teams_create`
+- `membership_teams_update`
+- `membership_teams_archive`
+- `membership_members_list`
+- `membership_members_set`
+- `membership_members_remove`
+
+### Custom records
+
+Objects are records the brand defines, such as a batch, a job, or a piece of equipment. They sit apart from customers and from tasks. Create a type, add fields, and save records. You can also set up a question page that updates this record and creates the next one.
+
+- `object_types_list`
+- `object_fields_list`
+- `object_relation_targets`
+- `object_types_upsert`
+- `object_fields_upsert`
+- `object_schema_batch_upsert`
+- `objects_list`
+- `objects_get`
+- `objects_upsert`
+- `objects_batch_upsert`
+- `objects_archive`
+- `object_actions_list`
+- `object_actions_save`
+- `object_actions_run`
+- `object_list_settings_upsert`
+- `object_reports_search`
+- `object_reports_get`
+
+### Workflows
+
+A workflow runs when a record is created or saved. Read one and save a change. It stays off until someone turns it on.
+
+- `workflows_list`
+- `workflows_get`
+- `workflows_draft_upsert`
+
+### Apps
+
+An app is a repeated job on the records the brand already keeps. Read the apps, save a change, run it, and confirm before that change is kept.
+
+- `apps_list`
+- `apps_get`
+- `apps_save`
+- `apps_run`
+- `apps_confirm`
+
+### Webhooks
+
+An inbound webhook lets another system push an event into myne, such as a form notification. List them, open one, and save the mapping. The save uses the mapping you send.
+
+- `webhooks_list`
+- `webhooks_get`
+- `webhooks_update`
+
+### Booking
+
+See booking pages, the meetings booked on them, and the brand calendar. Update a page or a meeting type. Those saves apply straight away.
+
+- `booking_pages_list`
+- `bookings_list`
+- `calendar_events_list`
+- `booking_page_update`
+- `booking_meeting_type_update`
+- `booking_team_page_upsert`
