@@ -1,12 +1,12 @@
 # Connect an assistant to myne
 
-Myne is the hospitality CRM at [myne.network](https://myne.network). A cafe, or a venue on Lightspeed, Square, or me&u, connects an assistant here.
+myne is the hospitality CRM at [myne.network](https://myne.network). A cafe, or a venue on Lightspeed, Square, or me&u, connects an assistant here.
 
 The guide is [docs.myne.network/mcp](https://docs.myne.network/mcp/).
 
-Staff use this connection so an assistant can set up campaigns, automations, journeys, forms, and custom records in myne. A partner system that keeps its own data in sync uses the Brands API.
+Use this connection so an assistant can set up campaigns, automations, journeys, forms, and Objects in myne. A partner system that keeps its own data in sync uses the Brands API.
 
-A staff member approves access in myne. The signed-in session lists the tools that person can use. The exact arguments come from that session.
+You approve access in myne. The assistant then sees the tools you can use. The arguments for each tool come from that connection.
 
 Production: `https://mcp.myne.network/mcp`
 
@@ -18,9 +18,9 @@ Development: `https://mcp.dev.myne.network/mcp`
 
 Look up the customers who have gone quiet, draft a campaign, and preview who would get it and what they would read. Sending the campaign stays a separate step in myne.
 
-### Track a job myne does not already have a screen for
+### Track a catering job or a piece of equipment
 
-Define the records, move them through stages, and add a workflow that runs when a record changes. The workflow stays off until someone turns it on.
+Set up Objects for the job, move them through stages, and add a workflow that runs when a record changes. The workflow stays off until someone turns it on.
 
 ### Reply to a customer
 
@@ -65,7 +65,7 @@ Find a customer, open their profile, and see what they have done. Add a customer
 
 ### Businesses
 
-Keep the companies you sell to or work with, and the people on those accounts. Set the owner, the primary contact, and a role. Link a company email domain so mail from that domain lands on the right account. Business accounts need to be turned on for the brand.
+Keep the companies you sell to or work with, and the contacts on those accounts. Set the Account Owner, the primary contact, and a role. Link a company email domain so mail from that domain lands on the right account. Business accounts need to be turned on for the brand.
 
 - `businesses_list`
 - `businesses_get`
@@ -115,7 +115,7 @@ Look up locations, products, categories, and activities before you build a campa
 
 ### Campaigns
 
-See campaigns and how one performed. Draft a campaign for a customer group, including the email, and preview who would receive it and what they would read. A draft does not send.
+See campaigns and how one performed. Draft a campaign for a Customer Group, including the email, and preview who would receive it and what they would read. A draft does not send.
 
 - `campaigns_list`
 - `campaigns_get`
@@ -128,7 +128,7 @@ See campaigns and how one performed. Draft a campaign for a customer group, incl
 
 ### Automations
 
-An automation runs when something happens, such as a visit or a reply. Read one, change an inactive one, and check recent runs. Turning it on waits until someone confirms that plan.
+An automation runs when something happens, such as a visit or a reply. Read one, change an inactive one, and check recent runs. It stays off until someone confirms it should turn on.
 
 - `automations_list`
 - `automations_get`
@@ -141,7 +141,7 @@ An automation runs when something happens, such as a visit or a reply. Read one,
 
 ### Journeys
 
-A journey moves one customer or one custom record through stages. Create a journey, place someone on a stage, and update the fields on their card. Placing them on a stage happens straight away.
+A journey moves one customer or one Object record through stages. Create a journey, place someone on a stage, and update the fields on their card. Placing them on a stage happens straight away.
 
 - `journeys_list`
 - `journeys_get`
@@ -179,7 +179,7 @@ Open the reports already in myne for a venue, a promotion, a reservation, or lab
 
 ### Forms
 
-See the forms customers fill in, and edit the questions. A form can also create a custom record when someone submits it, and it still saves the customer.
+See the forms customers fill in, and edit the questions. A form can also create an Object record when someone submits it, and it still saves the customer.
 
 - `forms_list`
 - `forms_get`
@@ -211,7 +211,7 @@ Open the brand's email templates and save a new one or a change. Use the email d
 
 ### Promotions
 
-See offers and open one. Save a draft of an offer. The draft stays off until someone finishes it in myne.
+See Promotions and open one. Save a draft. The draft stays off until someone finishes it in myne.
 
 - `promotions_list`
 - `promotions_get`
@@ -219,7 +219,7 @@ See offers and open one. Save a draft of an offer. The draft stays off until som
 
 ### Subscriptions
 
-A subscription is a paid membership a customer takes with the brand, such as a coffee club. See packages and who is paying. Save a draft of a package. A draft does not charge anyone. This is separate from the plan the brand pays myne.
+A Subscription is a coffee club or other membership a customer pays the brand for. See the packages and who is paying. Save a draft of a package. A draft does not charge anyone. Plan is what the brand pays myne.
 
 - `subscriptions_list`
 - `subscriptions_get`
@@ -247,9 +247,9 @@ A membership lets a customer join a team and share part of what they earn, such 
 - `membership_members_set`
 - `membership_members_remove`
 
-### Custom records
+### Objects
 
-Objects are records the brand defines, such as a batch, a job, or a piece of equipment. They sit apart from customers and from tasks. Create a type, add fields, and save records. You can also set up a question page that updates this record and creates the next one.
+Objects hold a batch, a catering job, or a piece of equipment. Create a type, add fields, and save records. You can also set up a question page that updates this record and creates the next one.
 
 - `object_types_list`
 - `object_fields_list`
