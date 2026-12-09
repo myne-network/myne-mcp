@@ -4,6 +4,8 @@ myne is the hospitality CRM at [myne.network](https://myne.network). A cafe, or 
 
 The guide is [docs.myne.network/mcp](https://docs.myne.network/mcp/).
 
+The tool schema is public at [docs.myne.network/mcp/schema.json](https://docs.myne.network/mcp/schema.json). Read it before you connect. It lists each tool and its arguments. Calling a tool still needs a staff connection.
+
 Use this connection so an assistant can set up campaigns, automations, journeys, forms, and Objects in myne. A partner system that keeps its own data in sync uses the Brands API.
 
 You approve access in myne. The assistant then sees the tools you can use. The arguments for each tool come from that connection.
