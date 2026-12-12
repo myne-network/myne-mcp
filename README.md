@@ -97,10 +97,12 @@ Add a field the brand wants on customers, businesses, or staff, such as a prefer
 
 ### Products and groups
 
-Look up locations, products, categories, and activities before you build a campaign or an offer. Create and update products and categories. The price is what the customer pays. When you stop selling a product, hide it. Past orders keep it.
+Look up locations, products, categories, product tags, and activities before you build a campaign or an offer. Add a tag to products, then find those products or limit sales by product to them. A tag is a type and a value, not a category. Create and update products and categories. The price is what the customer pays. When you stop selling a product, hide it. Past orders keep it.
 
 - `locations_list`
 - `products_list`
+- `product_tags_list`
+- `product_tags_add`
 - `products_get`
 - `products_create`
 - `products_update`
@@ -167,7 +169,7 @@ Read recent conversations and open one thread. Draft a reply, preview it, and se
 
 ### Signals
 
-Open the reports already in myne for a venue, a promotion, a reservation, or labour. Run a saved dashboard. You can also save a question as a Live Signal. Saving it does not put it on a schedule.
+Open the reports already in myne for a venue, a promotion, a reservation, or labour. Sales by product can be limited to products that share a tag. Run a saved dashboard. You can also save a question as a Live Signal. Saving it does not put it on a schedule.
 
 - `signals_dashboards_list`
 - `signals_dashboards_get`
