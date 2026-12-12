@@ -8,7 +8,7 @@ The tool schema is public at [docs.myne.network/mcp/schema.json](https://docs.my
 
 Use this connection so an assistant can set up campaigns, automations, journeys, forms, and Objects in myne. A partner system that keeps its own data in sync uses the Brands API.
 
-You approve access in myne. The assistant then sees the tools you can use. The arguments for each tool come from that connection.
+You approve access in myne, for one brand or several. The assistant then sees the tools you can use and the brands on this connection. Name the brand you want. If you add or remove a brand, connect again so the assistant sees the new set. The arguments for each tool come from that connection.
 
 Production: `https://mcp.myne.network/mcp`
 
@@ -40,7 +40,7 @@ Save an app on the records the brand already keeps, run it, and confirm the chan
 
 ### Session
 
-See who is signed in and which brand you are on. See which features are on, and turn one on or off. Turning a feature on does not connect a POS or another outside app.
+See who is signed in and which brands this connection includes. See which features are on, and turn one on or off. Turning a feature on does not connect a POS or another outside app.
 
 - `user_me`
 - `brand_summary`
