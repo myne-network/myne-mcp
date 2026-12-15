@@ -169,7 +169,7 @@ Read recent conversations and open one thread. Draft a reply, preview it, and se
 
 ### Signals
 
-Open the reports already in myne for a venue, a promotion, a reservation, or labour. Sales by product can be limited to products that share a tag. The same search includes this brand's Live Signals and saved dashboards. You can save a question, put it on a schedule, create a dashboard, and schedule an email of a report.
+Open the reports already in myne for a venue, a promotion, a reservation, or labour. Sales by product can be limited to products that share a tag. The same search includes this brand's Live Signals and saved dashboards. Run a saved dashboard. You can save a question as a Live Signal; saving it does not put it on a schedule. Putting it on a schedule, creating a dashboard, and scheduling an email of a report are separate actions.
 
 - `signals_dashboards_list`
 - `signals_dashboards_get`
