@@ -169,19 +169,28 @@ Read recent conversations and open one thread. Draft a reply, preview it, and se
 
 ### Signals
 
-Open the reports already in myne for a venue, a promotion, a reservation, or labour. Sales by product can be limited to products that share a tag. The same search includes this brand's Live Signals and saved dashboards. Run a saved dashboard. You can save a question as a Live Signal; saving it does not put it on a schedule. Putting it on a schedule, creating a dashboard, and scheduling an email of a report are separate actions.
+Signals covers the Signals Feed, pre-built Reports, and Custom Dashboards. Sales by product can be limited to products that share a tag. An AI Signal is a question with a run schedule. Its cards show on the Signals Feed. A Custom Dashboard is the page. A Custom Report is a tile on that page, and one can be saved to the home screen. A Report or a Custom Dashboard can be emailed once or on a schedule.
 
 - `signals_dashboards_list`
 - `signals_dashboards_get`
 - `signals_dashboards_run`
 - `signals_dashboards_create`
 - `signals_dashboards_widget_create`
+- `signals_dashboards_widget_update`
+- `signals_dashboards_report_run`
+- `signals_dashboards_report_home`
+- `signals_feed_get`
 - `signals_reports_search`
 - `signals_reports_get`
 - `signals_list`
 - `signals_get`
 - `signals_create`
 - `signals_update`
+- `signals_run`
+- `signals_delete`
+- `signals_feed_mark`
+- `signals_feed_feedback`
+- `signals_email_send`
 - `signals_email_schedules_list`
 - `signals_email_schedules_create`
 - `signals_email_schedules_update`
