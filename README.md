@@ -207,7 +207,7 @@ See the forms customers fill in, and edit the questions. A form can also create 
 
 ### Images
 
-Search the image library, bring in photos from a website, and name images that have no name. Create or adjust an image, or make a GIF for an email. Placing that image in an email is a separate step.
+Search the image library, bring in photos from a website, and name images that have no name. Create or adjust an image, make a black or white version, or make a GIF for an email. Placing that image in an email is a separate step.
 
 - `images_list`
 - `images_discover_website`
@@ -216,6 +216,7 @@ Search the image library, bring in photos from a website, and name images that h
 - `images_describe`
 - `images_label`
 - `images_create`
+- `images_recolor`
 - `images_gif`
 - `images_jobs`
 
