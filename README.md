@@ -97,7 +97,7 @@ Add a field the brand wants on customers, businesses, or staff, such as a prefer
 
 ### Products and groups
 
-Look up locations, products, categories, product tags, and activities before you build a campaign or an offer. Add a tag to products, then find those products or limit sales by product to them. A tag is a type and a value, not a category. Create and update products and categories. The price is what the customer pays. When you stop selling a product, hide it. Past orders keep it.
+Look up locations, products, categories, product tags, and activities before you build a campaign or an offer. Add a tag to products, then find those products or limit sales by product to them. A tag is a type and a value, not a category. Create and update products and categories. The price is what the customer pays. When you stop selling a product, hide it. Past orders keep it. Create a manual Customer Group, then add or remove customers.
 
 - `locations_list`
 - `products_list`
@@ -116,6 +116,9 @@ Look up locations, products, categories, product tags, and activities before you
 - `groups_list`
 - `groups_get`
 - `groups_update`
+- `groups_create`
+- `groups_add_member`
+- `groups_remove_member`
 
 ### Campaigns
 
