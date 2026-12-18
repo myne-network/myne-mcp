@@ -30,7 +30,7 @@ Open the conversation, draft the reply, and send it once the staff member confir
 
 ### See how a venue is doing
 
-Check who is rostered, how labour spend compares with sales, and the reports for a venue or a promotion.
+Open the reports for a venue, a promotion, or labour, then read the one you need.
 
 ### Run a repeated admin job
 
@@ -198,14 +198,6 @@ Signals covers the Signals Feed, pre-built Reports, and Custom Dashboards. Sales
 - `signals_email_schedules_create`
 - `signals_email_schedules_update`
 - `signals_email_schedules_remove`
-
-### Labour
-
-Check the roster, labour spend, and how that spend compares with sales. Past weeks use approved timesheets. Upcoming weeks use the roster as the hours and spend budget, next to projected sales.
-
-- `labour_vs_revenue`
-- `timesheets_list`
-- `roster_list`
 
 ### Forms
 
