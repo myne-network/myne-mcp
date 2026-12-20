@@ -220,6 +220,19 @@ Check the roster, labour spend, and how that spend compares with sales. Past wee
 - `timesheets_list`
 - `roster_list`
 
+### Payments
+
+Check whether Stripe is connected for customer payments, list unpaid customer Subscription and Stripe invoices, send a hosted checkout or card-setup link, and charge a saved card on file after a staff member confirms. This is for customers paying the venue, not the brand's myne plan.
+
+- `commerce_status`
+- `commerce_checkout_create`
+- `commerce_setup_checkout_create`
+- `commerce_payment_methods_list`
+- `commerce_charge_card`
+- `commerce_payment_get`
+- `commerce_invoices_list`
+- `commerce_invoice_pay`
+
 ### Forms
 
 A form is how someone joins or sends an enquiry. See the forms on this brand, change the questions, and copy the hosted link or website embed. Keep a form on one page, or split it into pages with follow-up questions and limits on what they can pick. Check which choices a question actually offers, including choices from a custom property and choices that change after an earlier answer. A submission always saves the customer. It can also create an Object record. Archive a form after the signed-in person agrees.
@@ -373,6 +386,10 @@ Put the tracking snippet on the brand website, then turn on website login so ret
 - `website_write_key_create`
 - `website_login_update`
 - `website_write_key_regenerate`
+- `website_catalogue_get`
+- `website_catalogue_enable`
+- `website_catalogue_publish`
+- `website_catalogue_unpublish`
 
 ### Billing
 
