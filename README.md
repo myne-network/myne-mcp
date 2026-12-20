@@ -6,9 +6,9 @@ The guide is [docs.myne.network/mcp](https://docs.myne.network/mcp/).
 
 The tool schema is public at [docs.myne.network/mcp/schema.json](https://docs.myne.network/mcp/schema.json). Read it before you connect. It lists each tool and its arguments. Calling a tool still needs a staff connection.
 
-Use this connection so an assistant can set up campaigns, automations, journeys, forms, and Objects in myne. A partner system that keeps its own data in sync uses the Brands API.
+Connect an assistant to myne so it can look after the brand with you. It can create a brand, set up campaigns, automations, journeys, forms, Connection pages, and Objects, check the plan and invoices, and put tracking and website login on the brand site. A partner system that keeps its own records in sync uses the Brands API.
 
-You approve access in myne, for one brand or several. The assistant then sees the tools you can use and the brands on this connection. Name the brand you want. If you add or remove a brand, connect again so the assistant sees the new set. The arguments for each tool come from that connection.
+You approve access in myne, for one brand or several. The assistant then sees what you can do and which brands are on this connection. Name the brand you want. A brand created on this connection is added straight away. If you add or remove a brand another way, connect again so the assistant sees the new set.
 
 Production: `https://mcp.myne.network/mcp`
 
@@ -36,14 +36,27 @@ Check who is rostered, how labour spend compares with sales, and the reports for
 
 Save an app on the records the brand already keeps, run it, and confirm the change with someone on the team.
 
+### Check the plan and invoices
+
+Read the current plan and payment health, then list the invoices. Changing the plan, opening checkout, or opening the billing portal waits until the person who manages billing agrees.
+
+### Add tracking and sign-in to the brand site
+
+Get the snippet for this brand, allow the website domains, and turn on website login after the staff member agrees. The live site uses the snippet. The assistant configures myne. It does not sign customers in.
+
+### Put a signup form on the website
+
+Open or create the form, copy the hosted link or website embed, and choose it as the website login signup form. Put the same form on a Connection page when people join from a QR code.
+
 ## Skills
 
 ### Session
 
-See who is signed in and which brands this connection includes. See which features are on, and turn one on or off. Turning a feature on does not connect a POS or another outside app.
+See who is signed in and which brands this connection includes. Create a new brand for the signed-in person after they agree. That brand is added to this connection. See which features are on, and turn one on or off. Turning a feature on does not connect a POS or another outside app.
 
 - `user_me`
 - `brand_summary`
+- `brand_create`
 - `features_list`
 - `features_enable`
 - `features_disable`
@@ -209,12 +222,24 @@ Check the roster, labour spend, and how that spend compares with sales. Past wee
 
 ### Forms
 
-See the forms customers fill in, and edit the questions. A form can also create an Object record when someone submits it, and it still saves the customer.
+A form is how someone joins or sends an enquiry. See the forms on this brand, change the questions, and copy the hosted link or website embed. Keep a form on one page, or split it into pages with follow-up questions and limits on what they can pick. Check which choices a question actually offers, including choices from a custom property and choices that change after an earlier answer. A submission always saves the customer. It can also create an Object record. Archive a form after the signed-in person agrees.
 
 - `forms_list`
 - `forms_get`
 - `forms_option_targets`
+- `forms_field_options`
 - `forms_upsert`
+- `forms_archive`
+
+### Connection pages
+
+A Connection page is the join screen someone opens from a QR code or a link. Set the form, promotions, content, and Subscriptions on that page, and choose whether they give their details first. Publish or archive the page after the signed-in person agrees.
+
+- `connection_pages_list`
+- `connection_pages_get`
+- `connection_pages_upsert`
+- `connection_pages_archive`
+- `content_list`
 
 ### Images
 
@@ -336,3 +361,27 @@ See booking pages, the meetings booked on them, and the brand calendar. Update a
 - `booking_page_update`
 - `booking_meeting_type_update`
 - `booking_team_page_upsert`
+
+### Website
+
+Put the tracking snippet on the brand website, then turn on website login so returning customers can sign in. Get the snippets and examples for sign-in, a members page, and a welcome that uses their first name. Allow the site domains, choose the signup form, and turn login on after the signed-in person agrees. After the snippet is live, check that page views and sign-ins arrived.
+
+- `website_install_get`
+- `website_recipes_get`
+- `website_client_api_get`
+- `website_tracking_status`
+- `website_write_key_create`
+- `website_login_update`
+- `website_write_key_regenerate`
+
+### Billing
+
+See the plan and payment health for a brand, the plans that brand can choose, and its invoices. Plan is what the brand pays myne. Change the plan, open checkout, or open the billing portal when the signed-in person can manage billing. Checkout and the portal return a link for that person to finish.
+
+- `billing_status`
+- `billing_plans_list`
+- `billing_invoices_list`
+- `billing_invoice_get`
+- `billing_change_plan`
+- `billing_checkout`
+- `billing_portal`
