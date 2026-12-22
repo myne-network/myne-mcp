@@ -40,6 +40,10 @@ Save an app on the records the brand already keeps, run it, and confirm the chan
 
 Read the current plan and payment health, then list the invoices. Changing the plan, opening checkout, or opening the billing portal waits until the person who manages billing agrees.
 
+### Read the Xero profit and loss
+
+When Xero is connected, read the profit and loss, balance sheet, and the other financial reports for a month, a quarter, or a financial year.
+
 ### Add tracking and sign-in to the brand site
 
 Get the snippet for this brand, allow the website domains, and turn on website login after the staff member agrees. The live site uses the snippet. The assistant configures myne. It does not sign customers in.
@@ -256,11 +260,12 @@ A Connection page is the join screen someone opens from a QR code or a link. Set
 
 ### Images
 
-Search the image library, bring in photos from a website, and name images that have no name. Create or adjust an image, make a black or white version, or make a GIF for an email. Placing that image in an email is a separate step.
+Search the image library, upload a dropped file or public image URL, bring in photos from a website, and name images that have no name. Create or adjust an image, make a black or white version, or make a GIF. Reuse library URLs in Print Assets, campaigns, Connection pages, or products.
 
 - `images_list`
 - `images_discover_website`
 - `images_import`
+- `images_upload`
 - `images_describe_status`
 - `images_describe`
 - `images_label`
@@ -268,6 +273,19 @@ Search the image library, bring in photos from a website, and name images that h
 - `images_recolor`
 - `images_gif`
 - `images_jobs`
+
+### Print assets
+
+List QR codes and starter print templates, save named Print Assets designs using library images, logos, copy, and QRs, and generate 300 DPI PNG, JPG, or PDF files with optional 3 mm bleed.
+
+- `qr_codes_list`
+- `qr_codes_create`
+- `print_assets_templates_list`
+- `print_assets_list`
+- `print_assets_get`
+- `print_assets_upsert`
+- `print_assets_remove`
+- `print_assets_generate`
 
 ### Email templates
 
@@ -402,3 +420,18 @@ See the plan and payment health for a brand, the plans that brand can choose, an
 - `billing_change_plan`
 - `billing_checkout`
 - `billing_portal`
+
+### Xero finance
+
+When Xero is connected, read that organisation's financial reports: profit and loss, balance sheet, trial balance, executive summary, bank summary, budget summary, aged receivables, aged payables, and published tax reports. Month, quarter, and year follow the Xero period. These figures come from Xero. They are not the brand's myne plan, and they are not Subscription invoices.
+
+- `xero_status`
+- `xero_profit_and_loss`
+- `xero_balance_sheet`
+- `xero_trial_balance`
+- `xero_executive_summary`
+- `xero_bank_summary`
+- `xero_budget_summary`
+- `xero_aged_receivables`
+- `xero_aged_payables`
+- `xero_tax_reports`
